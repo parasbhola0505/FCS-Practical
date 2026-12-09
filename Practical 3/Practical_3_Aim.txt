@@ -1,0 +1,20 @@
+PRACTICAL 3
+Directory-oriented commands: cd, pwd, mkdir, rmdir and their options
+==============================================================================
+AIM
+ To navigate and manage the Linux directory hierarchy using pwd, cd, mkdir and rmdir.
+
+LEARNING OUTCOMES
+ - pwd -L (logical, shows symlink path, default) and pwd -P (physical, resolved path).
+ - cd, cd ~, cd .., cd -, cd / for fast navigation.
+ - mkdir -p (create parents), -m (set mode e.g. 755), -v (verbose).
+ - rmdir removes only EMPTY directories; -p removes empty parents, -v verbose.
+
+DETAILS
+ A symbolic link link_dir -> real_dir is created to show the difference between
+ pwd -L and pwd -P. mkdir -pvm 755 app/build/logs/2026 builds a nested tree with
+ rwxr-xr-x permissions. rmdir -pv removes nested -> parent -> grandparent when empty;
+ rmdir on a non-empty directory fails (safety feature).
+
+RESULT
+ Directory creation, navigation, symlink path handling and safe removal demonstrated.

@@ -1,0 +1,28 @@
+PRACTICAL 7
+Version Control with Git: Repository Creation, Staging and Commit History
+==============================================================================
+AIM
+ To understand version control and perform basic Git operations: create a repository,
+ stage files, commit, and view commit history.
+
+LEARNING OUTCOMES
+ - Distinguish working directory, staging area (index) and local repository.
+ - Install and configure Git (user.name, user.email, init.defaultBranch main).
+ - git init, git status, git add <file> / git add ., git commit -m "msg".
+ - Inspect history: git log, --oneline, --stat, --graph; compare with git diff.
+
+INSTALLATION
+ Ubuntu/Debian: sudo apt update && sudo apt install git -y
+ Fedora/RHEL  : sudo dnf install git -y     macOS: brew install git
+ Windows      : installer from git-scm.com (keep Git Bash and PATH options).
+
+COMMAND TABLE
+ git init               create an empty repository (.git directory)
+ git status             state of working directory and staging area
+ git add <file> / .     stage changes
+ git commit -m "msg"    save staged changes permanently
+ git diff               line-by-line difference of working copy vs staging area
+ git log [--oneline]    chronological history
+
+RESULT
+ A repository was created, two commits were made and history was inspected.

@@ -1,0 +1,20 @@
+PRACTICAL 8
+Basic Linux Command-Line Operations
+==============================================================================
+AIM
+ To learn file management, directory navigation, file viewing and getting help
+ through the terminal.
+
+LEARNING OUTCOMES
+ - Navigate with pwd, cd, ls (-l, -a, -R).
+ - Create (touch, mkdir -p), copy (cp), move/rename (mv) and remove (rm, rmdir).
+ - View files: cat, cat -n, less, head -n, tail -n.
+ - Get help: man, whatis, info, --help, man -k keyword.
+
+QUICK REFERENCE
+ pwd | ls -l -a -h | cd ~ .. - | mkdir -p -v | touch | cp -r -i | mv -i -v |
+ rm -r -f -i | cat -n | less -N | head/tail -n N | man 1 ls | whatis | --help
+
+RESULT
+ A cli_lab directory tree was built, files were created/copied/renamed/viewed and
+ everything was removed with confirmation.

@@ -1,0 +1,35 @@
+PRACTICAL 1
+Installation, Configuration & Customisation of Linux; Introduction to GCC Compiler;
+Time Stamping and Automating Execution using Makefile
+==============================================================================
+AIM
+ a) Install Linux (Ubuntu) on an Oracle VirtualBox virtual machine and configure it.
+ b) Understand the GCC compiler and compile/run a C program.
+ c) Study the three Linux timestamps (access, modify, change) and set them with touch.
+ d) Automate multi-file compilation with a Makefile.
+
+OBJECTIVE
+ Install and configure a Linux VM, learn the four stages of compilation
+ (preprocess -> compile -> assemble -> link) and build projects automatically.
+
+LEARNING OUTCOMES
+ - Create a VM (RAM, CPU, VDI disk) in VirtualBox and install Ubuntu from an ISO.
+ - Explain GCC stages and use the flags -E, -S, -c, -o, -Wall.
+ - Read timestamps with stat; change them with touch -a / -m -t YYYYMMDDhhmm.ss.
+ - Write a Makefile with targets, dependencies, and a clean rule.
+
+DETAILS
+ Files in this folder:
+   Practical_1.c        Hello program compiled with GCC
+   Practical_1.sh       Commands: gcc stages, stat/touch, make
+   makefile_demo/       main.c add.c sub.c mul.c calc.h Makefile
+ Compile : gcc -Wall Practical_1.c -o hello
+ Timestamps: Access (atime) = last read, Modify (mtime) = last content change,
+             Change (ctime) = last metadata change (permissions/ownership).
+ Makefile: a rule runs only when a prerequisite is newer than its target.
+ Note: Makefile recipe lines must start with a TAB; "make clean" removes *.o and *.exe.
+ VirtualBox settings used: Ubuntu 64-bit, 2 GB RAM, dynamically allocated VDI disk.
+
+RESULT
+ Ubuntu VM setup studied, C program compiled with GCC, timestamps modified and the
+ multi-file project built with make.

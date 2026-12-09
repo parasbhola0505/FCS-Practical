@@ -1,0 +1,29 @@
+PRACTICAL 6
+Linux memory management commands: free, vmstat; allocation system calls malloc, sbrk;
+how memory is allocated and used by running processes
+==============================================================================
+AIM
+ To understand Linux virtual memory, read system memory statistics, and observe how
+ processes obtain memory through sbrk()/brk(), malloc() and mmap().
+
+LEARNING OUTCOMES
+ - Interpret free -h (total, used, free, shared, buff/cache, available) and vmstat
+   (procs r/b, memory swpd/free/buff/cache, swap si/so, io bi/bo, system in/cs, cpu us/sy/id/wa).
+ - Differentiate VIRT (virtual size), RES/RSS (resident in RAM) and SHR (shared).
+ - malloc() uses brk()/sbrk() for small blocks (< 128 KB by default in glibc) and
+   mmap() for large ones (>= 128 KB); free() on an mmap block calls munmap().
+ - Inspect address space with /proc/[pid]/maps and pmap.
+
+CONCEPTS
+ Paging (4 KB pages, MMU + page tables), demand paging / lazy allocation (physical RAM
+ is assigned on first write -> page fault), page cache and buffers (reclaimed on demand).
+
+DETAILS
+ Practical_6.c: Part A moves the program break with sbrk(+128 KB); Part B shows small
+ vs large malloc addresses; Part C allocates 100 MB and prints VmSize/VmRSS from
+ /proc/self/status before malloc, after malloc, after memset and after free.
+ Build: gcc -Wall Practical_6.c -o Practical_6
+
+RESULT
+ VIRT rose by ~100 MB at malloc() while RSS rose only after memset() touched the pages,
+ confirming demand paging; the program break moved by exactly 131072 bytes.

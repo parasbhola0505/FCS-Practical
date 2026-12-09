@@ -1,0 +1,24 @@
+PRACTICAL 4
+Basic and user status commands: su, sudo, man, help, history, who, whoami, id, uname,
+uptime, free, tty, cal, date, hostname, reboot, clear and their options
+==============================================================================
+AIM
+ To inspect user identity, sessions, privileges, system health and terminal state.
+
+COMMANDS AND OPTIONS
+ whoami   effective user name.
+ id       -u UID | -g GID | -G all groups | -n names (id -un).
+ who      -H header | -b last boot | -a everything.
+ tty      terminal device (/dev/pts/0); -s silent, exit status only.
+ su       - / -l login shell | -c "cmd" run one command (su - developer).
+ sudo     -u user | -i root login shell | -l list rights | -v refresh | -k forget password.
+ uname    -a all | -s kernel | -r release | -m architecture.
+ uptime   -p pretty | -s since.            free   -h human | -m MB | -g GB | -s N repeat.
+ hostname -i / -I addresses | -f FQDN.     date   -u UTC | +FORMAT | -s set (root).
+ cal      -3 three months | -y year | -j Julian.
+ man      -k keyword search | -f short description.   help  -d short topic description.
+ history  N last N | -c clear | -d offset delete.     clear -x keeps scrollback.
+ reboot   -f force | -p power off (restarts the machine - documented, not executed).
+
+RESULT
+ User, privilege, system-status, help and terminal-control commands were executed.

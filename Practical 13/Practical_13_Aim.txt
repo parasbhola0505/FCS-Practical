@@ -1,0 +1,25 @@
+PRACTICAL 13
+Computer System Performance Analysis using top, htop, vmstat, iostat and free
+==============================================================================
+AIM
+ To analyse system performance by monitoring CPU utilisation, memory usage, disk
+ activity and running processes.
+
+REQUIREMENTS
+ Ubuntu/Linux machine or VM and a terminal.
+
+COMMANDS
+ top      running processes, CPU and memory per process; exit with q (batch: top -b -n 1).
+ htop     interactive coloured process viewer; exit with F10.
+          Install: sudo apt update && sudo apt install htop
+ vmstat   processes, memory, swap, IO, system and CPU; vmstat 2 = every 2 seconds.
+ iostat   CPU and disk I/O statistics (tps, kB read/s, kB wrtn/s, %util).
+          Install: sudo apt install sysstat; iostat 2 refreshes every 2 seconds.
+ free -h  total/used/free/available memory and swap in readable units.
+
+WHAT TO OBSERVE
+ CPU idle %, load, running tasks, memory used vs available, swap activity (si/so),
+ disk tps and %util.
+
+RESULT
+ CPU, memory, disk and process activity were monitored with the five tools.

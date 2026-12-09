@@ -1,0 +1,31 @@
+PRACTICAL 2
+Basic Commands of Linux OS: Navigation (ls, cd), File manipulation (cp, mv, rm),
+Viewing (cat, less), whereis, whatis and their options
+==============================================================================
+AIM
+ To build command-line fluency: navigate the filesystem, copy/move/rename/remove
+ files safely, view text files and locate commands and their documentation.
+
+LEARNING OUTCOMES
+ - Navigate with absolute and relative paths using cd and ls.
+ - Use cp, mv and rm with options -r, -i, -f, -v.
+ - View files with cat (whole file) and less (paginated).
+ - Find binaries/manuals with whereis and one-line summaries with whatis.
+
+COMMANDS AND OPTIONS
+ ls   -l long | -a hidden | -h human sizes | -R recursive | -t by time
+ cd   ~ home | .. parent | - previous | / root
+ cp   -r recursive | -i prompt | -v verbose | -u only newer
+ mv   -i prompt | -f force | -v verbose | -n no overwrite
+ rm   -r recursive | -f force | -i prompt | -d empty dirs  (rm -rf is permanent!)
+ cat  -n number lines | -b number non-blank | -E show $ | -s squeeze blanks
+ less -N line numbers | /pattern search | G end | g start | q quit
+ whereis -b binary | -m manual | -s source        whatis -w wildcard | -r regex
+
+PROCEDURE
+ Create ~/linux_lab/docs, write sample.txt with echo and redirection (> and >>),
+ copy it to docs/, rename it with mv, view it with cat -n, page /etc/passwd with
+ less, query whereis/whatis, then clean up with rm -r -i.
+
+RESULT
+ All navigation, file-management and viewing commands executed successfully.

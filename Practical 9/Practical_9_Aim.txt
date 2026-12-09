@@ -1,0 +1,36 @@
+PRACTICAL 9
+GitHub: Creating Remote Repositories and Synchronising with Local Repositories
+==============================================================================
+AIM
+ To create a GitHub repository and synchronise local and remote repositories using
+ basic Git commands.
+
+PREREQUISITES
+ Git installed; a GitHub account; authentication by SSH key or Personal Access
+ Token (PAT, used as the password over HTTPS).
+
+STEPS ON GITHUB (web interface)
+ 1. Log in -> "+" (top right) -> New repository.
+ 2. Name: github-sync-demo, Public or Private.
+ 3. Leave "Add a README", ".gitignore" and "license" UNCHECKED (empty remote).
+ 4. Create repository and copy the HTTPS/SSH URL.
+
+COMMANDS
+ git remote add origin <url>   link local repo to remote alias "origin"
+ git remote -v                 show remote fetch/push URLs
+ git branch -M main            name the branch main
+ git push -u origin main       publish and set upstream tracking
+ git clone <url> [dir]         copy a remote repository
+ git fetch origin              download changes without merging
+ git pull origin main          fetch + merge
+
+WORKFLOW DEMONSTRATED
+ Create local repo -> commit -> add remote -> push -> clone into cloned_project ->
+ commit there -> push -> pull in the original repo and verify README.md.
+
+NOTE ON Practical_9.sh
+ A local bare repository (/tmp/github-sync-demo.git) replaces github.com so the script
+ runs offline. Replace REMOTE with your own GitHub URL to repeat it on GitHub.
+
+RESULT
+ Local and remote repositories were synchronised in both directions.

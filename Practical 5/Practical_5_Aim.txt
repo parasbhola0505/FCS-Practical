@@ -1,0 +1,28 @@
+PRACTICAL 5
+Create and manage processes using fork(), exec() and wait(); study parent-child
+relationships and process lifecycle in Linux
+==============================================================================
+AIM
+ To create processes with fork(), replace a process image with exec(), and
+ synchronise parent and child with wait().
+
+LEARNING OUTCOMES
+ - fork() returns <0 on error, 0 in the child, and the child's PID in the parent.
+ - The exec() family (execlp here) overwrites the calling process's memory image;
+   code after exec runs only if exec fails.
+ - wait()/waitpid() blocks the parent until a child ends, prevents zombie
+   processes and returns the exit status (WIFEXITED, WEXITSTATUS).
+ - Inspect PID, PPID and hierarchy with ps and pstree.
+
+PROCESS LIFECYCLE
+ New -> Ready -> Running -> Waiting (sleep/I/O) -> Terminated (zombie until the
+ parent calls wait()).
+
+DETAILS
+ Practical_5.c holds three demos: A) fork + getpid/getppid, B) fork + execlp("ls"),
+ C) fork + sleep(2) + exit(42) with the parent reading the status through wait().
+ Build: gcc -Wall Practical_5.c -o Practical_5
+
+RESULT
+ Child processes were created, replaced by ls and reaped; child exit code 42 was
+ received by the parent.
