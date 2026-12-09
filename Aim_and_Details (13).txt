@@ -1,0 +1,15 @@
+Practical 6: Linux Memory Management and Allocation
+===================================================
+
+Aim:
+To study Linux virtual memory, memory monitoring commands, and memory allocation through malloc(), brk()/sbrk() and mmap().
+
+Details:
+- Inspect system memory with free and vmstat.
+- Understand virtual memory, demand paging, page cache, VIRT, RSS and SHR.
+- Trace heap expansion with sbrk().
+- Compare smaller and larger malloc() allocations.
+- Observe process memory maps and the effect of touching allocated memory.
+
+C files: sbrk_demo.c, malloc_threshold_demo.c and memory_usage_demo.c.
+The source PDF describes use of /proc/[pid]/maps, pmap and strace for observation.

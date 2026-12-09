@@ -1,0 +1,13 @@
+Practical 11: Creating a Cloud-Based Virtual Machine and Basic Linux Operations
+===============================================================================
+
+Aim:
+To create and configure a cloud-based virtual machine and perform basic Linux operations on it.
+
+Details:
+- Create an Ubuntu VM using Google Cloud Compute Engine.
+- Connect through browser-based SSH.
+- Run pwd, ls, mkdir, cd, echo, cat, whoami, free -h, df -h and uname -a.
+- Record observations and the result.
+
+No C program is specified in the source PDF.

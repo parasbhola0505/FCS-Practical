@@ -1,0 +1,14 @@
+Practical 13: Computer System Performance Analysis
+==================================================
+
+Aim:
+To analyze computer system performance by monitoring CPU utilization, memory usage, disk activity and running processes using top, htop, vmstat, iostat and free.
+
+Details:
+- Monitor processes and CPU/memory use with top and htop.
+- Observe process, memory, swap and CPU statistics with vmstat.
+- Inspect disk I/O with iostat (sysstat package).
+- Inspect RAM and swap with free -h.
+- Record observations and the result.
+
+See commands.sh. No C program is specified in the source PDF.

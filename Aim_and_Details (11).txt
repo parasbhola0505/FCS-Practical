@@ -1,0 +1,13 @@
+Practical 5: Process Management using fork, exec and wait
+=========================================================
+
+Aim:
+To gain practical experience with Linux process creation and management using fork(), the exec() family and wait(), and to study parent-child process relationships and lifecycle behaviour.
+
+Details:
+- Create a child process and inspect PID/PPID using fork().
+- Replace the child process image using execlp().
+- Synchronize parent and child using wait() and inspect the child exit status.
+- Compile with gcc -Wall and run each demonstration.
+
+C files: fork_demo.c, exec_demo.c and wait_demo.c.

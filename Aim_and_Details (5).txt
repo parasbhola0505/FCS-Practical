@@ -1,0 +1,14 @@
+Practical 2: Basic Linux Commands: Navigation, File Manipulation and Viewing
+============================================================================
+
+Aim:
+To build command-line skills for navigating the Linux filesystem, managing files, viewing text files, and locating command documentation.
+
+Details:
+- Navigation: ls and cd (including common options).
+- File operations: cp, mv and rm.
+- Viewing: cat and less.
+- Command discovery/documentation: whereis and whatis.
+- Practice in a temporary workspace and clean up test files safely.
+
+See commands.sh for the practical command sequence. This is a Linux command-line experiment; the source PDF does not specify a C program.

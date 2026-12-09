@@ -1,0 +1,14 @@
+Practical 4: Linux User Status and System Status Commands
+=========================================================
+
+Aim:
+To understand Linux user/session management, privilege commands, system information, resource monitoring, help facilities and terminal control.
+
+Details:
+- User/session: whoami, id, who and tty.
+- Privileges: su and sudo.
+- System information: uname, uptime, free, hostname, date and cal.
+- Help/history: man, help and history.
+- Terminal/power: clear and reboot.
+
+See commands.sh. Use privilege and reboot commands only where authorized. The source PDF does not specify a C program.
