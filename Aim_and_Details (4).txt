@@ -1,0 +1,14 @@
+Practical 8: Basic Linux Command-Line Operations
+================================================
+
+Aim:
+To learn and execute basic Linux command-line operations for file management, directory navigation, file viewing and command help.
+
+Details:
+- Navigate with pwd, cd and ls.
+- Create files/directories with touch and mkdir.
+- Copy, move, rename and remove using cp, mv, rm and rmdir.
+- Inspect content using cat, less, head and tail.
+- Obtain assistance using man, whatis, info and --help.
+
+See commands.sh. The source PDF does not specify a C program.

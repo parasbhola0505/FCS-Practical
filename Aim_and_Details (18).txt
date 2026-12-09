@@ -1,0 +1,13 @@
+Practical 3: Directory-Oriented Linux Commands
+==============================================
+
+Aim:
+To learn directory navigation and management using pwd, cd, mkdir and rmdir.
+
+Details:
+- Display logical and physical working-directory paths with pwd.
+- Navigate using cd and common path shortcuts.
+- Create nested directory structures and set permissions using mkdir.
+- Remove empty directories and parent paths safely using rmdir.
+
+See commands.sh. The source PDF does not specify a C program.
